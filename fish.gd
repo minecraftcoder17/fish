@@ -24,14 +24,7 @@ func _process(delta: float) -> void:
 	else:
 		toangle(0, 500)
 
-
-#
-	#if linear_velocity.x > 1 : 
-		#stretch = 1
-	#elif linear_velocity.x < -1 :
-		#stretch = -1
-
-	$Icon/Fish.scale.x = move_toward($Icon/Fish.scale.x, stretch*0.1, delta*10)
+	$Icon/Fish.scale.x = move_toward($Icon/Fish.scale.x, stretch*0.1, delta)
 	
 func toangle(angle : float, torque : float):
 	if angle > rotation:
