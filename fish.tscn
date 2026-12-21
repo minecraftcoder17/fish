@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cjlgk6x8y4fv0"]
+
+[ext_resource type="Script" uid="uid://cshebncs5eeiy" path="res://fish.gd" id="1_hgn23"]
+[ext_resource type="Texture2D" uid="uid://bouqs4yfb0y2w" path="res://fish1.png" id="2_hgn23"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hgn23"]
+height = 72.0
+
+[node name="Fish" type="RigidBody2D" unique_id=1193431558]
+z_index = 2
+gravity_scale = 0.1
+linear_damp = 3.0
+script = ExtResource("1_hgn23")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=416912543]
+rotation = -1.5707964
+shape = SubResource("CapsuleShape2D_hgn23")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1609582478]
+
+[node name="Icon" type="Node2D" parent="." unique_id=689923547]
+
+[node name="Fish" type="Sprite2D" parent="Icon" unique_id=261919438]
+position = Vector2(-3.000001, 1.9999995)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_hgn23")

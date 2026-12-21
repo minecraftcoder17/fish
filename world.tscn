@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cr3tsj02ofsxx"]
+
+[ext_resource type="Texture2D" uid="uid://b6lv71kotxril" path="res://icon.svg" id="1_f3sb7"]
+[ext_resource type="PackedScene" uid="uid://cjlgk6x8y4fv0" path="res://fish.tscn" id="2_fj7yv"]
+
+[node name="World" type="Node2D" unique_id=1589178763]
+
+[node name="Fish" parent="." unique_id=1193431558 instance=ExtResource("2_fj7yv")]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=297488923]
+repeat_size = Vector2(128, 128)
+repeat_times = 20
+
+[node name="Icon" type="Sprite2D" parent="Parallax2D" unique_id=647698466]
+self_modulate = Color(0, 0, 1, 1)
+texture = ExtResource("1_f3sb7")
