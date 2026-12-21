@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bnwixgt46ovbl"]
+
+[ext_resource type="Texture2D" uid="uid://dsl0atontvrth" path="res://fish4.png" id="1_kgenr"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ir0lk"]
+friction = 0.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6o464"]
+height = 72.0
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=1052420676]
+mass = 0.05
+physics_material_override = SubResource("PhysicsMaterial_ir0lk")
+gravity_scale = 0.05
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1326403458]
+rotation = -1.5707964
+shape = SubResource("CapsuleShape2D_6o464")
+
+[node name="Icon" type="Node2D" parent="." unique_id=683886037]
+
+[node name="Fish" type="Sprite2D" parent="Icon" unique_id=306787741]
+position = Vector2(-3.000001, 1.9999995)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_kgenr")

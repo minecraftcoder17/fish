@@ -11,11 +11,11 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	var velx = Input.get_axis("left", "right")
 	if velx :
-		apply_central_force(Vector2(velx*500,0))
+		apply_central_force(Vector2(velx*500,0).rotated(global_rotation))
 		stretch = velx
 
 	if Input.is_action_pressed("up"):
-		apply_central_force(Vector2(0,-500))
+		apply_central_force(Vector2(0,-200))
 		#apply_torque(stretch*-500)
 		toangle(-0.5*stretch, 800)
 	elif Input.is_action_pressed("down"):
@@ -23,7 +23,6 @@ func _process(delta: float) -> void:
 		toangle(0.5*stretch, 800)
 	else:
 		toangle(0, 500)
-
 	$Icon/Fish.scale.x = move_toward($Icon/Fish.scale.x, stretch*0.1, delta)
 	
 func toangle(angle : float, torque : float):
