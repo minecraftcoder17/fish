@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bnwixgt46ovbl"]
 
-[ext_resource type="Texture2D" uid="uid://dsl0atontvrth" path="res://fish4.png" id="1_kgenr"]
+[ext_resource type="Texture2D" uid="uid://ckyrsxaf8ksvv" path="res://fish7.png" id="1_kgenr"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ir0lk"]
 friction = 0.0
