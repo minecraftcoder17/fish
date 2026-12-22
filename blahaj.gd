@@ -8,8 +8,8 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	apply_central_force(Vector2(sin($Timer.time_left+offset)*30, (-2 if inity + 100*offset < global_position.y else 0)).rotated(global_rotation))
-	var target = 1 if sin($Timer.time_left+offset) > 0 else -1
+	apply_central_force(Vector2(sin($Timer.time_left/2+offset)*30, (-2 if inity + 100*offset < global_position.y else 0)).rotated(global_rotation))
+	var target = 1 if sin($Timer.time_left/2+offset) > 0 else -1
 	$Icon/Fish.scale.x = move_toward($Icon/Fish.scale.x, -0.7 * target, delta)
 	toangle(sin($Timer.time_left/5+offset)*0.1, 50)
 	if rotation > 0.2 :
