@@ -5,7 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://cbl33a0oeec5i" path="res://bubble.png" id="3_6ik3a"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_hgn23"]
-friction = 0.3
+friction = 0.14
+bounce = 0.23
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hgn23"]
 radius = 12.0
@@ -31,9 +32,18 @@ turbulence_enabled = true
 turbulence_influence_min = 0.0
 turbulence_influence_max = 0.049000002
 
+[sub_resource type="Gradient" id="Gradient_6ik3a"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_oovoc"]
+gradient = SubResource("Gradient_6ik3a")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 1)
+
 [node name="Fish" type="RigidBody2D" unique_id=1193431558]
 z_index = 2
-mass = 0.08
+mass = 0.2
 physics_material_override = SubResource("PhysicsMaterial_hgn23")
 gravity_scale = 0.1
 linear_damp = 2.0
@@ -44,6 +54,8 @@ rotation = -1.5707964
 shape = SubResource("CapsuleShape2D_hgn23")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1609582478]
+position_smoothing_enabled = true
+position_smoothing_speed = 15.0
 
 [node name="Icon" type="Node2D" parent="." unique_id=689923547]
 
@@ -61,3 +73,7 @@ texture = ExtResource("3_6ik3a")
 lifetime = 5.0
 explosiveness = 0.52
 process_material = SubResource("ParticleProcessMaterial_oovoc")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=293957446]
+scale = Vector2(15, 15)
+texture = SubResource("GradientTexture2D_oovoc")

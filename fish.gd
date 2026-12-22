@@ -9,26 +9,27 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	
 	var velx = Input.get_axis("left", "right")
 	if velx :
-		apply_central_force(Vector2(velx*50,0).rotated(global_rotation))
+		apply_central_force(Vector2(velx*375*mass,0)+Vector2(velx*250*mass,0).rotated(global_rotation))
 		stretch = velx
 
 	if Input.is_action_pressed("up"):
-		apply_central_force(Vector2(0,-50))
+		apply_central_force(Vector2(0,-625*mass))
 		#apply_torque(stretch*-500)
-		toangle(-0.5*stretch, 80)
+		toangle(-0.5*stretch, 1000*mass)
 	elif Input.is_action_pressed("down"):
-		apply_central_force(Vector2(0,50))
-		toangle(0.5*stretch, 80)
+		apply_central_force(Vector2(0,625*mass))
+		toangle(0.5*stretch, 1000*mass)
 	else:
-		toangle(0, 50)
+		toangle(0, 625*mass)
 	$Icon/Fish.scale.x = move_toward($Icon/Fish.scale.x, stretch*0.1, delta)
 	
 	if rotation > 1.5 :
-		toangle(1.5, 80)
+		toangle(1.5, 1000*mass)
 	if rotation <- 1.5 :
-		toangle(-1.5, 80)
+		toangle(-1.5, 1000*mass)
 func toangle(angle : float, torque : float):
 	if angle > rotation:
 		apply_torque(torque)
