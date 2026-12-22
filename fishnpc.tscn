@@ -5,6 +5,7 @@
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ir0lk"]
 friction = 0.0
+bounce = 0.2
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6o464"]
 height = 72.0
@@ -12,7 +13,7 @@ height = 72.0
 [node name="RigidBody2D" type="RigidBody2D" unique_id=1052420676]
 mass = 0.05
 physics_material_override = SubResource("PhysicsMaterial_ir0lk")
-gravity_scale = 0.05
+gravity_scale = 0.02
 linear_damp = 3.0
 script = ExtResource("1_6o464")
 

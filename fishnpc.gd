@@ -10,7 +10,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	apply_central_force(Vector2(sin($Timer.time_left+offset)*30, sin($Timer.time_left/3-offset)*5).rotated(global_rotation))
 	$Icon/Fish.scale.x = move_toward($Icon/Fish.scale.x, 0.1 * sin($Timer.time_left+offset), 5*delta)
-	toangle(0, 50)
+	toangle(sin($Timer.time_left/5+offset)*0.1, 50)
 	if rotation > 0.2 :
 		toangle(0, 100)
 	if rotation <- 0.2 :
