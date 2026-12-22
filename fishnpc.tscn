@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bnwixgt46ovbl"]
 
-[ext_resource type="Texture2D" uid="uid://ckyrsxaf8ksvv" path="res://fish7.png" id="1_kgenr"]
+[ext_resource type="Script" uid="uid://c66mif7gfdh2k" path="res://fishnpc.gd" id="1_6o464"]
+[ext_resource type="SpriteFrames" uid="uid://cfnau8yalcd8c" path="res://fish_frames.tres" id="2_6o464"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ir0lk"]
 friction = 0.0
@@ -12,6 +13,8 @@ height = 72.0
 mass = 0.05
 physics_material_override = SubResource("PhysicsMaterial_ir0lk")
 gravity_scale = 0.05
+linear_damp = 3.0
+script = ExtResource("1_6o464")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1326403458]
 rotation = -1.5707964
@@ -19,7 +22,12 @@ shape = SubResource("CapsuleShape2D_6o464")
 
 [node name="Icon" type="Node2D" parent="." unique_id=683886037]
 
-[node name="Fish" type="Sprite2D" parent="Icon" unique_id=306787741]
+[node name="Fish" type="AnimatedSprite2D" parent="Icon" unique_id=2132659096]
 position = Vector2(-3.000001, 1.9999995)
 scale = Vector2(0.1, 0.1)
-texture = ExtResource("1_kgenr")
+sprite_frames = ExtResource("2_6o464")
+speed_scale = 0.0
+
+[node name="Timer" type="Timer" parent="." unique_id=756287982]
+wait_time = 31.416
+autostart = true

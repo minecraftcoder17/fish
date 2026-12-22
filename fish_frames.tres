@@ -1,0 +1,34 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cfnau8yalcd8c"]
+
+[ext_resource type="Texture2D" uid="uid://b7l5jafv26ptm" path="res://fish2.png" id="1_sfdmw"]
+[ext_resource type="Texture2D" uid="uid://b2k3ldsulbeu3" path="res://fish3.png" id="2_2dy4s"]
+[ext_resource type="Texture2D" uid="uid://dsl0atontvrth" path="res://fish4.png" id="3_8kfcn"]
+[ext_resource type="Texture2D" uid="uid://mbo8oqllbdlo" path="res://fish6.png" id="5_03s8a"]
+[ext_resource type="Texture2D" uid="uid://ckyrsxaf8ksvv" path="res://fish7.png" id="6_lxj1q"]
+[ext_resource type="Texture2D" uid="uid://b6lv71kotxril" path="res://icon.svg" id="7_2dy4s"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_sfdmw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_2dy4s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8kfcn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_03s8a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_lxj1q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_2dy4s")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
