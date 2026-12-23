@@ -31,7 +31,8 @@ func _process(delta: float) -> void:
 	if rotation <- 1.5 :
 		toangle(-1.5, 1000*mass)
 		
-	$CanvasModulate.color.b = (48 - position.y / 50)/255
+	if position.y > 4000:
+		$CanvasModulate.color.b = (128 - clamp(position.y / 50, 80, 128))/256
 func toangle(angle : float, torque : float):
 	if angle > rotation:
 		apply_torque(torque)
