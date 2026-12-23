@@ -23,11 +23,9 @@ shape = SubResource("CapsuleShape2D_6o464")
 
 [node name="Icon" type="Node2D" parent="." unique_id=683886037]
 
-[node name="Fish" type="AnimatedSprite2D" parent="Icon" unique_id=2132659096]
-position = Vector2(-3.000001, 1.9999995)
+[node name="Fish" type="AnimatedSprite2D" parent="Icon" unique_id=1687107113]
 scale = Vector2(0.1, 0.1)
 sprite_frames = ExtResource("2_6o464")
-speed_scale = 0.0
 
 [node name="Timer" type="Timer" parent="." unique_id=756287982]
 wait_time = 31.416
