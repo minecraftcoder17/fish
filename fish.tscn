@@ -43,6 +43,7 @@ fill_to = Vector2(0.5, 1)
 
 [node name="Fish" type="RigidBody2D" unique_id=1193431558]
 z_index = 2
+collision_layer = 3
 mass = 0.2
 physics_material_override = SubResource("PhysicsMaterial_hgn23")
 gravity_scale = 0.1
@@ -77,3 +78,6 @@ process_material = SubResource("ParticleProcessMaterial_oovoc")
 [node name="PointLight2D" type="PointLight2D" parent="." unique_id=293957446]
 scale = Vector2(15, 15)
 texture = SubResource("GradientTexture2D_oovoc")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1357542184]
+color = Color(0.009745436, 0, 0.189479, 1)
