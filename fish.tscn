@@ -69,7 +69,7 @@ texture = ExtResource("2_hgn23")
 z_index = -1
 position = Vector2(520, -150)
 scale = Vector2(9.999999, 9.999999)
-amount = 3
+amount = 4
 texture = ExtResource("3_6ik3a")
 lifetime = 5.0
 explosiveness = 0.52
@@ -77,7 +77,8 @@ process_material = SubResource("ParticleProcessMaterial_oovoc")
 
 [node name="PointLight2D" type="PointLight2D" parent="." unique_id=293957446]
 scale = Vector2(15, 15)
+energy = 0.8
 texture = SubResource("GradientTexture2D_oovoc")
+height = 249.0
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1357542184]
-color = Color(0.009745436, 0, 0.189479, 1)

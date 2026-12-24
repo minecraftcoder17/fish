@@ -15,12 +15,13 @@ height = 72.0
 blend_mode = 1
 
 [sub_resource type="Gradient" id="Gradient_8ojj5"]
+interpolation_mode = 2
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_8dgf1"]
 gradient = SubResource("Gradient_8ojj5")
-width = 5
-height = 5
+width = 11
+height = 11
 fill = 1
 fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(0.5, 0)
@@ -37,16 +38,21 @@ curve = SubResource("Curve_8ojj5")
 particle_flag_disable_z = true
 emission_shape = 3
 emission_box_extents = Vector3(20, 1, 1)
+angle_min = 1.0728835e-05
+angle_max = 720.0
 inherit_velocity_ratio = 0.576
+direction = Vector3(0, 1, 0)
+initial_velocity_max = 75.27
 gravity = Vector3(0, 100, 0)
 scale_min = 0.5
-scale_max = 2.0
 color = Color(0.864824, 0.9035213, 0.9999985, 1)
 alpha_curve = SubResource("CurveTexture_8dgf1")
 hue_variation_min = -0.12000002
 hue_variation_max = 0.059999976
 turbulence_enabled = true
-turbulence_noise_scale = 7.462
+turbulence_noise_strength = 1.43
+turbulence_noise_scale = 8.681
+turbulence_influence_min = 0.07
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_8dgf1"]
 blend_mode = 1
