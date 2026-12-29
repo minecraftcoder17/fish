@@ -1,6 +1,6 @@
 extends Node2D
-var world1 = preload("res://world.tscn")
-var currentscene = "res://world.tscn"
+var world1 = preload("res://home.tscn")
+var currentscene = "res://home.tscn"
 var playerposition = Vector2(0,0)
 
 # Called when the node enters the scene tree for the first time.
