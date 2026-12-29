@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://btuofpj81dt4j" path="res://jelly.tscn" id="4_xjnkp"]
 [ext_resource type="PackedScene" uid="uid://bnwixgt46ovbl" path="res://fishnpc.tscn" id="5_mf6h1"]
 [ext_resource type="PackedScene" uid="uid://db5md5wqjfvua" path="res://blahaj.tscn" id="6_k023l"]
+[ext_resource type="PackedScene" uid="uid://dcmpkq4rfhe5w" path="res://fishgroup.tscn" id="8_f5bfu"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mu6c3"]
 texture = ExtResource("3_f5bfu")
@@ -286,3 +287,6 @@ scale = Vector2(12.68458, 1.0542694)
 
 [node name="RigidBody2D" parent="." unique_id=1052420676 instance=ExtResource("6_k023l")]
 position = Vector2(114, 8135)
+
+[node name="Node2D" parent="." unique_id=1801064929 instance=ExtResource("8_f5bfu")]
+position = Vector2(5012, 7664)
