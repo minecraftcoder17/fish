@@ -251,7 +251,7 @@ script/source = "extends Area2D
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dwbse"]
 size = Vector2(4546.25, 370.36548)
 
-[node name="World" type="Node2D" unique_id=1589178763]
+[node name="World" type="Node2D" unique_id=1589178763 groups=["world"]]
 
 [node name="Fish" parent="." unique_id=1193431558 instance=ExtResource("2_fj7yv")]
 

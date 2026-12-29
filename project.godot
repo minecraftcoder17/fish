@@ -11,13 +11,18 @@ config_version=5
 [application]
 
 config/name="Tailon"
-run/main_scene="uid://cr3tsj02ofsxx"
+run/main_scene="uid://b2k8y6nwp255x"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/better-tile-editor/plugin.cfg", "res://addons/godot_super-wakatime/plugin.cfg")
+
+[global_group]
+
+root=""
+world=""
 
 [input]
 

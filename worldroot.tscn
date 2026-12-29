@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b2k8y6nwp255x"]
+
+[ext_resource type="Script" uid="uid://m2mdwm1gu81h" path="res://worldroot.gd" id="1_maj63"]
+
+[node name="worldroot" type="Node2D" unique_id=1726741001 groups=["root"]]
+script = ExtResource("1_maj63")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1885700635]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=624641860]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
