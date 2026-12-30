@@ -1,6 +1,6 @@
 extends RigidBody2D
 var stretch = 1
-const speed = 1 #10
+const speed = 1.3
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
