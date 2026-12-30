@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://b2k8y6nwp255x"]
+
+[ext_resource type="Script" uid="uid://m2mdwm1gu81h" path="res://worldroot.gd" id="1_maj63"]
+
+[node name="worldroot" type="Node2D" unique_id=1726741001 groups=["root"]]
+script = ExtResource("1_maj63")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1885700635]
+layer = 10
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=624641860]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=837849748]
+anchors_preset = -1
+anchor_right = 0.31510416
+anchor_bottom = 0.118827164
+theme_override_colors/font_color = Color(4.813075e-06, 0.5814822, 0.72519577, 1)
+theme_override_font_sizes/font_size = 50
+text = "Coins : 0/10"
+metadata/_edit_use_anchors_ = true

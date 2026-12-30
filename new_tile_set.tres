@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://btuofpj81dt4j" path="res://jelly.tscn" id="2_x7jcc"]
 [ext_resource type="PackedScene" uid="uid://bnwixgt46ovbl" path="res://fishnpc.tscn" id="3_3j5wi"]
 [ext_resource type="PackedScene" uid="uid://dcmpkq4rfhe5w" path="res://fishgroup.tscn" id="4_e8l5q"]
+[ext_resource type="PackedScene" uid="uid://cxmb6w6i5ytei" path="res://coin.tscn" id="5_e8l5q"]
 [ext_resource type="Texture2D" uid="uid://ckn0ve45iecsy" path="res://tileset_pieces.png" id="5_x7jcc"]
 [ext_resource type="Texture2D" uid="uid://d3kyddoovdnyd" path="res://tileset_2_pieces.png" id="6_3j5wi"]
 
@@ -485,6 +486,7 @@ texture_region_size = Vector2i(128, 128)
 scenes/1/scene = ExtResource("2_x7jcc")
 scenes/2/scene = ExtResource("3_3j5wi")
 scenes/3/scene = ExtResource("4_e8l5q")
+scenes/4/scene = ExtResource("5_e8l5q")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3j5wi"]
 texture = ExtResource("5_x7jcc")
@@ -1102,10 +1104,10 @@ metadata/_better_terrain = {
 &"path": "res://addons/better-tile-editor/icons/SingleTile.svg"
 }, "", {
 &"tile": {
-&"alt": 0,
-&"coord": [2, 2],
-&"size": [6, 2],
-&"source": 0
+&"alt": 4,
+&"coord": [0, 0],
+&"size": [1, 1],
+&"source": 1
 }
 }],
 &"terrains": [["New terrain", Color(0.26495016, 0.045394897, 0.46484375, 1), 0, [], {

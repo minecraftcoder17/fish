@@ -2,6 +2,7 @@ extends Node2D
 var world1 = preload("res://home.tscn")
 var currentscene = "res://home.tscn"
 var playerposition = Vector2(0,0)
+var coins = []
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -35,3 +36,8 @@ func set_scene(setscene : String) -> void:
 	var tween2 = create_tween()
 	tween2.tween_property($CanvasLayer/ColorRect, "color:a", 0, 0.5)
 	await tween2.finished
+	
+func _process(_delta: float) -> void:
+
+	$CanvasLayer/Label.text = "Coins : "+str(coins.size())+"/10"
+	$CanvasLayer/Label.visible = coins.size()>= 1
