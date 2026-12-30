@@ -39,5 +39,8 @@ func set_scene(setscene : String) -> void:
 	
 func _process(_delta: float) -> void:
 
-	$CanvasLayer/Label.text = "Coins : "+str(coins.size())+"/10"
-	$CanvasLayer/Label.visible = coins.size()>= 1
+	$CanvasLayer/Label.text = "Coins : "+str(coins.size())+"/15"
+	$CanvasLayer/Label.visible = coins.size()>= 1 and coins.size()< 15
+	if coins.size() == 15 and currentscene != "res://end.tscn":
+		currentscene = "res://end.tscn"
+		set_scene("res://end.tscn")

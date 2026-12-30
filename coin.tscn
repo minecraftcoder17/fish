@@ -1,10 +1,22 @@
 [gd_scene format=3 uid="uid://cxmb6w6i5ytei"]
 
 [ext_resource type="Script" uid="uid://2o4sltpfyjlf" path="res://coin.gd" id="1_0t63x"]
-[ext_resource type="Texture2D" uid="uid://cfmwb6a7cqf4o" path="res://blahaj.png" id="2_v7riw"]
+[ext_resource type="Texture2D" uid="uid://ccy0cgjui6d7y" path="res://blahajcoin.png" id="2_0t63x"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_pdq0q"]
 radius = 62.0
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_0t63x"]
+light_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_v7riw"]
+colors = PackedColorArray(1, 1, 0, 1, 1, 1, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_pdq0q"]
+gradient = SubResource("Gradient_v7riw")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
 
 [node name="Coin" type="Node2D" unique_id=793831942]
 script = ExtResource("1_0t63x")
@@ -16,10 +28,16 @@ collision_mask = 2
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1149678661]
 shape = SubResource("CircleShape2D_pdq0q")
 
-[node name="Blahaj" type="Sprite2D" parent="." unique_id=1014220697]
-position = Vector2(0, -2)
-rotation = 1.7313604
-scale = Vector2(0.3486328, 0.5205078)
-texture = ExtResource("2_v7riw")
+[node name="Blahajcoin" type="Sprite2D" parent="." unique_id=1582305834]
+material = SubResource("CanvasItemMaterial_0t63x")
+position = Vector2(1, 12)
+scale = Vector2(0.2485352, 0.2485352)
+texture = ExtResource("2_0t63x")
+
+[node name="PointLight2D" type="PointLight2D" parent="Blahajcoin" unique_id=832160042]
+position = Vector2(-4.023575, -48.282898)
+scale = Vector2(20.117874, 20.117874)
+energy = 10.0
+texture = SubResource("GradientTexture2D_pdq0q")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
