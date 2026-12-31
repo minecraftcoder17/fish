@@ -1,14 +1,24 @@
-# tailon
-This is a game for Hack Club Tailon! Swim around the ocean and collect coins, or just swim around and explore!  
+# Fish Game
+This is a game created for Hack Club Tailon - https://tailon.hackclub.com/
 
-Made in Godot, assets made in Krita, tilemaps made in Godot with Better Tile Editor plugin
+## Overview
+In this game, you play as a fish, and use WASD or arrow keys to move around and explore the ocean. There are 15 hidden coins hidden around the map, with an end screen if all of them are collected. In addition, there are other fish, jellyfish, and (friendly) sharks also swimming around in the ocean.
 
-<img width="1021" height="618" alt="image" src="https://github.com/user-attachments/assets/8468bb01-4541-49ec-886b-29b212440168" />
+## Demo
+The web build of the game at https://artefiction.itch.io/fish-game-thing!  
 
-Try the game at https://artefiction.itch.io/fish-game-thing
+Use WASD or the arrow keys to move!
 
-Inspired by fish :3
+## Code
+Repo at https://github.com/minecraftcoder17/fish/
 
-also inspired by blahaj :3
+Made with Godot v4.6 (8h 46m on Hackatime)
 
-<img width="561" height="356" alt="image" src="https://github.com/user-attachments/assets/15361ff3-ef00-43c9-9f77-bfe31650f8c8" />
+All assets were made with Krita.
+
+Made by Artefiction (@minecraftcoder17 on Github)
+
+## Screenshots
+<img width="710" height="464" alt="image" src="https://github.com/user-attachments/assets/321a1944-dae7-4890-a521-978e391b3815" />
+
+<img width="757" height="413" alt="image" src="https://github.com/user-attachments/assets/20c37135-5939-4cde-a71b-d6927037ce27" />
